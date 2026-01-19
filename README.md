@@ -1,0 +1,2 @@
+# Informatika-
+Tugas informatika 
